@@ -1,9 +1,7 @@
 # Paper Desk
 
-An Obsidian workspace for reading papers. It brings Zotero literature notes, daily paper recommendations, and the reading queue into one sidebar.
+Read Zotero papers, browse a daily paper feed, and work through your reading queue in Obsidian.
 
 ![Paper Desk FEED tab with ranked papers and filed PDFs](docs/images/paper-desk-feed.png)
 
-*Live FEED showing published papers and their PDF status.*
-
-[Setup and usage](docs/setup.md) · [License](LICENSE)
+[Setup](docs/setup.md)
