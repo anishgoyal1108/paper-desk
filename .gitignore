@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+# never commit settings, secrets, state or synced chats
+data.json
+env
+.env
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+hub.lock
+queue/
+store/
