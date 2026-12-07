@@ -1,0 +1,10 @@
+[Unit]
+Description=Build tomorrow's paper digest every evening
+
+[Timer]
+OnCalendar=*-*-* 21:30
+Persistent=true
+RandomizedDelaySec=5m
+
+[Install]
+WantedBy=timers.target

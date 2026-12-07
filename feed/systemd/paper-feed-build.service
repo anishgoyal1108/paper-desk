@@ -1,0 +1,12 @@
+[Unit]
+Description=paper-feed: pick, file and link the next day's papers
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/paper-feed/env
+WorkingDirectory=%h/.local/share/paper-feed
+# "scheduled" = tomorrow at 21:30; today when a missed run catches up at boot
+ExecStart=%h/.local/bin/paper-feed build --date scheduled
+Nice=10
+TimeoutStartSec=30min

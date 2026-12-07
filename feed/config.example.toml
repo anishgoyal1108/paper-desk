@@ -1,0 +1,45 @@
+# Copy to ~/.config/paper-feed/config.toml. Every key is optional; these are the defaults unless noted.
+
+default_count = 3            # papers per day
+foundational_share = 0.333   # about one in three is an older, much-cited paper
+recent_months = 18
+foundational_min_age_years = 5
+foundational_min_citations = 150
+pdf_max_mb = 100
+openalex_daily_calls = 300
+categorize_threshold = 0.45
+
+# Who the LLM judge is choosing for, in a few words (default "a graduate student").
+reader = "a graduate student in machine learning"
+
+# arXiv: every new paper in the narrow categories, plus papers in the broad ones whose abstract has one of the
+# terms. Both are empty by default, so no arXiv listing is read until you fill them in.
+arxiv_days = 5
+arxiv_narrow = ["cs.LG"]
+arxiv_broad = ["stat.ML"]
+arxiv_broad_terms = ["graph neural network", "message passing"]
+
+# Notes in the vault that describe what you work on. Sections headed "### Q1. ..." (research questions) and
+# "### 1. ..." (reading tracks) become ranking anchors.
+hub_notes = ["Research/Research questions.md"]
+
+venue_allow = []   # venues that get a bonus
+venue_deny = []    # venues that are dropped
+
+# "zotflow" when ZotFlow and zotero-hub make the literature notes (the Paper Desk setup); "stub" makes
+# paper-feed write a minimal note itself.
+notes_by = "zotflow"
+
+[llm]
+enabled = true
+model = "haiku"
+max_calls_per_day = 2
+max_tokens_per_day = 20000
+max_budget_usd = 0.05
+
+# One entry per top-level Zotero collection the feed may file into. The key is the collection's Zotero key
+# (zotero-hub categories --json lists them); the description helps the judge pick.
+[[collections]]
+name = "Graph Learning"
+key = "AAAAAAAA"
+description = "Learning on graphs: message passing, spectral methods, graph transformers."

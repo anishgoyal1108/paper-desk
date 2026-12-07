@@ -1,0 +1,15 @@
+[Unit]
+Description=paper-feed API + MCP server (127.0.0.1:8510; optionally published with tailscale serve)
+After=network-online.target
+
+[Service]
+Type=exec
+EnvironmentFile=%h/.config/paper-feed/env
+WorkingDirectory=%h/.local/share/paper-feed
+ExecStart=%h/.local/bin/paper-feed serve
+Restart=on-failure
+RestartSec=5
+Nice=10
+
+[Install]
+WantedBy=default.target

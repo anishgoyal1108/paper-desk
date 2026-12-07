@@ -1,0 +1,9 @@
+[Unit]
+Description=Retry pending paper-feed Zotero filing every 15 minutes
+
+[Timer]
+OnCalendar=*:0/15
+RandomizedDelaySec=30s
+
+[Install]
+WantedBy=timers.target

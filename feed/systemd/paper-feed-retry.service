@@ -1,0 +1,11 @@
+[Unit]
+Description=paper-feed: finish pending Zotero filing (needs Zotero running)
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/paper-feed/env
+WorkingDirectory=%h/.local/share/paper-feed
+ExecStart=%h/.local/bin/paper-feed retry
+Nice=10
+TimeoutStartSec=20min
