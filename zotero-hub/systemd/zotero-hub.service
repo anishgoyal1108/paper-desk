@@ -1,0 +1,10 @@
+[Unit]
+Description=zotero-hub: category files and Zotero collections, memberships, PDF intake, ZotFlow trigger
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B %h/.local/bin/zotero-hub sync
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin
+TimeoutStartSec=900
+Nice=10
