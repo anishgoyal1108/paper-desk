@@ -1,0 +1,9 @@
+{
+  "id": "paper-desk",
+  "name": "Paper Desk",
+  "version": "0.2.0",
+  "minAppVersion": "1.8.7",
+  "description": "LIT, LENS, FEED and PAPER: run /lit, /lens, /feed and /paper as jobs through claude-bridge, edit paper categories, add PDFs, and act on the paper feed directly. Works on desktop and mobile.",
+  "author": "Anish Goyal",
+  "isDesktopOnly": false
+}
