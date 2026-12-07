@@ -1,0 +1,6 @@
+[Unit]
+Description=zotero-llm-sync: share LLM for Zotero chats through the vault (export; import while Zotero is closed)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B %h/.local/bin/zotero-llm-sync auto
